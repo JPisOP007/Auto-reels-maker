@@ -1,0 +1,13 @@
+# Virtual environment
+venv/
+
+# Video files
+*.mp4
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables
+.env
